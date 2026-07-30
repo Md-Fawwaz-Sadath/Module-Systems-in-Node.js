@@ -1,4 +1,4 @@
-function linearSearch(arr, value) {
+export function linearSearch(arr, value) {
     for (let i = 0; i < arr.length; i++) {
         if (arr[i] === value) {
             return i; // Return the index of the found value
@@ -8,7 +8,7 @@ function linearSearch(arr, value) {
 }
 
 
-function binarySearch(arr, value) {
+export function binarySearch(arr, value) {
  let left = 0;
  let right = arr.length - 1;
  let middle = Math.floor((left + right) / 2);
@@ -28,4 +28,4 @@ function binarySearch(arr, value) {
 }
 
 
-module.exports = { linearSearch, binarySearch };
+// module.exports = { linearSearch, binarySearch };
